@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(cd /c/Electricidad/electrostock && npm install && npm install react-router-dom 2>&1)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(start http://localhost:5173)",
+      "Bash(curl -s http://localhost:3845 2>/dev/null | head -20 || echo \"Figma MCP not running on 3845\"\ncurl -s http://localhost:3846 2>/dev/null | head -5 || echo \"not on 3846\")",
+      "Bash(git init:*)"
+    ]
+  }
+}
